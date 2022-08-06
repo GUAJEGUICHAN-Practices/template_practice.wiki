@@ -6,6 +6,7 @@
 ---
 - 코테를 모아놓은 웹사이트입니다.
 - Figma [Link](https://www.figma.com/file/XNyP1qBzVSbzZgwvIJvOd0/%EC%BD%94%ED%85%8C%EB%AA%A8%EC%95%84?node-id=5%3A154)
+- 백로그 [Link](https://docs.google.com/spreadsheets/d/1-t6xiX1KdwCUCbkT2OkTCg2d1CF5oT6qZM-mFhQ6mqs/edit?usp=sharing)
 
 🤝 Team Rule
 ---
