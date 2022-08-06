@@ -5,7 +5,7 @@
 🔥 기획 및 디자인
 ---
 - 코테를 모아놓은 웹사이트입니다.
-- Figma Link
+- Figma [Link](https://www.figma.com/file/XNyP1qBzVSbzZgwvIJvOd0/%EC%BD%94%ED%85%8C%EB%AA%A8%EC%95%84?node-id=5%3A154)
 
 🤝 Team Rule
 ---
