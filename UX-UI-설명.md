@@ -12,6 +12,7 @@
   - 각 게시글 당 제목과 날짜가 들어갑니다.
 - 게시글 디테일 조회
   - T자 형 안에 게시글이 표현됩니다.
+  - <보기> 네모 칸 안에 자세한 문제 설명이 들어갑니다.
 # 각 화면
 ![image](https://user-images.githubusercontent.com/27064187/184465068-860a3be5-bab4-4d0c-a7af-7c80d13dd10e.png)
 ![image](https://user-images.githubusercontent.com/27064187/184465076-effcaa02-0dc1-4bbe-84eb-8beb0e00cc3d.png)
